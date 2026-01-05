@@ -83,40 +83,24 @@
         // TOTAL KEGIATAN: 101 KEGIATAN
         const initialActivities = [
             // --- Cuti Bersama (Collective Leave) ---
-            { week: 1, day: 3, dayName: "Rabu", activity: "Hari Bakti PU Ke 80", time: "Sepanjang Hari", pic: "Pemerintah/Perusahaan", type: "national_day" },
-            { week: 4, day: 5, dayName: "Jumat", activity: "Cuti Bersama Hari Raya Natal", time: "Sepanjang Hari", pic: "Pemerintah/Perusahaan", type: "leave" },
+            { week: 1, day: 4, dayName: "Kamis", activity: "Tahun Baru", time: "Sepanjang Hari", pic: "Pemerintah/Perusahaan", type: "national_day" },
+            { week: 3, day: 5, dayName: "Jumat", activity: "Isra Miraj", time: "Sepanjang Hari", pic: "Pemerintah/Perusahaan", type: "national_day" },
 
             // --- Hari Besar Nasional (National Day) ---
             // Hari Pahlawan di Minggu 2, Hari Jumat (day: 5)
-            { week: 2, day: 5, dayName: "Jumat", activity: "Hari Ayah", time: "Sepanjang Hari", pic: "Nasional", type: "national_day" },
-            // Hari Sumpah Pemuda di Minggu 5, Hari Senin (day: 1) - Tambahan baru
-            { week: 4, day: 1, dayName: "Senin", activity: "Hari Ibu", time: "Sepanjang Hari", pic: "HRD & Manajemen", type: "national_day" },
-            { week: 4, day: 4, dayName: "Kamis", activity: "Hari Raya Natal", time: "Sepanjang Hari", pic: "HRD & Manajemen", type: "national_day" },
-            { week: 5, day: 3, dayName: "Rabu", activity: "Malam Pergantian Tahun", time: "Sepanjang Hari", pic: "Seluruh Pegawai", type: "national_day" },
-
-            
+        //    { week: 2, day: 5, dayName: "Jumat", activity: "Hari Ayah", time: "Sepanjang Hari", pic: "Nasional", type: "national_day" },
+ 
             // Minggu 1
             
             // Minggu 1, Selasa (day: 2) Cuti Bersama
-            { week: 1, day: 3, dayName: "Rabu", activity: "Upacara Dalam Rangka Harbak PU 80", time: "07:30 - 12:00", pic: "Seluruh Pegawai" },
-            { week: 1, day: 4, dayName: "Kamis", activity: "Perjadin : Sausu, Kab. Parigi Moutong", time: "Sepanjang Hari", pic: "Kabalai, Sharon, Hasdi, Ajie, Zul & Dayat" }, // Tambahan
-            { week: 1, day: 5, dayName: "Jumat", activity: "Perjadin : Sausu, Kab. Parigi Moutong", time: "Sepanjang Hari", pic: "Kabalai, Sharon, Hasdi, Ajie, Zul & Dayat" },
+           // { week: 1, day: 5, dayName: "Jumat", activity: "Upacara Dalam Rangka Harbak PU 80", time: "07:30 - 12:00", pic: "Seluruh Pegawai" },
 
             // Minggu 2
-            { week: 2, day: 3, dayName: "Rabu", activity: "Lomba Internal Dalam Rangka Harbak PU 80", time: "08:00 - 12:00", pic: "Seluruh Pegawai" },
-            { week: 2, day: 3, dayName: "Rabu", activity: "Audit Eksternal SMAP", time: "15:00 - 16:00", pic: "Seluruh Pegawai" },
-            { week: 2, day: 4, dayName: "Kamis", activity: "Audit Eksternal SMAP", time: "08:00 - 16:00", pic: "Seluruh Pegawai" },
-            { week: 2, day: 5, dayName: "Jumat", activity: "Audit Eksternal SMAP", time: "08:00 - 16:00", pic: "Seluruh Pegawai" },
+           // { week: 2, day: 3, dayName: "Rabu", activity: "Lomba Internal Dalam Rangka Harbak PU 80", time: "08:00 - 12:00", pic: "Seluruh Pegawai" },
             // Minggu 2, Jumat (day: 5) Hari Pahlawan
 
             // Minggu 3
-            { week: 3, day: 1, dayName: "Senin", activity: "Rapat TU Satker", time: "09:30 - 12:00", pic: "Kesatkeran" },
-            { week: 3, day: 2, dayName: "Selasa", activity: "Rapat TU Satker", time: "09:30 - 12:00", pic: "Kesatkeran" }, // Tambahan
-            { week: 3, day: 2, dayName: "Selasa", activity: "Perpisahan Fajar", time: "11:00 - Selesai", pic: "Seluruh Pegawai" },
-            // Minggu 3, Kamis (day: 4) Cuti Bersama
-            { week: 3, day: 4, dayName: "Kamis", activity: "Seminar Governance Beyond Comlience", time: "09:30 - Selesai", pic: "Kepala Balai" },
-            { week: 3, day: 4, dayName: "Kamis", activity: "Bimbingan Teknis Penulisan Karya Ilmiah", time: "14:00 - Selesai", pic: "Seluruh Pegawai" }, // Tambahan
-            { week: 3, day: 5, dayName: "Jumat", activity: "Sharing Session Pelaksanaan Sertifikasi Pengadaan Barang/Jasa (PBJ) Level-1", time: "10:00 - Selesai", pic: "CPNS PBJ" }, 
+         //   { week: 3, day: 1, dayName: "Senin", activity: "Rapat TU Satker", time: "09:30 - 12:00", pic: "Kesatkeran" },
             
             // Minggu 4
            // { week: 4, day: 1, dayName: "Senin", activity: "Rapat Strategi Pemasaran Digital", time: "10:30 - 12:00", pic: "Tim Digital" }, // Tambahan
@@ -378,7 +362,7 @@
     <div class="w-full mx-auto">
         <header class="text-center mb-10">
             <h1 class="text-4xl font-extrabold text-gray-800 mb-2">Jadwal Kegiatan Mingguan BP2JK SULTENG</h1>
-            <p class="text-lg text-gray-600">Kegiatan Harian Pada Bulan Desember 2025</p>
+            <p class="text-lg text-gray-600">Kegiatan Harian Pada Bulan Januari 2026</p>
         </header>
 
         <!-- Loading Indicator -->
@@ -395,7 +379,7 @@
 
         <!-- Catatan Penggunaan -->
         <footer class="mt-10 pt-6 border-t border-gray-300 text-center text-sm text-gray-500">
-            <p>&copy; BP2JK SULTENG - 2025</p>
+            <p>&copy; BP2JK SULTENG - 2026</p>
         </footer>
 
     </div>
@@ -403,3 +387,4 @@
 </body>
 
 </html>
+
